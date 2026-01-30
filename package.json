@@ -1,8 +1,10 @@
 {
-  "name": "fastify-mcp-server",
+  "name": "@iflow-mcp/neddl_fastify-mcp-server",
   "author": "Mustafa ONAL",
   "version": "0.1.0",
-  "private": true,
+  "bin": {
+    "iflow-mcp-neddl-fastify-mcp-server": "dist/mcp-stdio.js"
+  },
   "description": "🚀 High-performance MCP (Model Context Protocol) server built with Fastify, TypeScript, and functional programming. Production-ready with authentication, metrics, and auto-discovery capabilities for AI agents and LLM applications.",
   "keywords": [
     "mcp-server",

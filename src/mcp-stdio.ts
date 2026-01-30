@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // To use locally in Claude Desktop Point to this entrypoint
 // {
 //   "mcpServers": {
